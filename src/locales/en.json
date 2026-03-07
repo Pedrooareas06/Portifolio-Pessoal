@@ -1,0 +1,70 @@
+{
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "about": "About",
+    "skills": "Skills",
+    "certificates": "Certificates",
+    "contact": "Contact"
+  },
+  "intro": {
+    "hello": "Hello, world!"
+  },
+  "hero": {
+    "badge": "Front-end Developer",
+    "greeting": "Hello, world! 👋",
+    "iAm": "I am ",
+    "role": "Front-end Developer",
+    "subtitle": "Front-end Developer passionate about creating modern, intuitive web experiences that turn ideas into impactful interfaces.",
+    "contact": "Contact",
+    "github": "GitHub",
+    "resume": "Resume"
+  },
+  "featured": {
+    "title": "Featured Project",
+    "subtitle": "featured:",
+    "badge": "Featured",
+    "viewProject": "View Project",
+    "repository": "Repository"
+  },
+  "projects": {
+    "title": "Projects",
+    "viewDetails": "View Details"
+  },
+  "about": {
+    "title": "About Me",
+    "readFullStory": "Read full story →",
+    "short": "I currently work as a front-end developer at Leader Empresarial. Front-end Developer, 19 years old, passionate about creating modern and intuitive interfaces. With leadership and teamwork experience developed during years in football, I now apply these skills to developing innovative tech solutions.",
+    "full": "I'm Pedro Henrique De Lima Arêas, 19 years old, and I work as a front-end developer at Leader Empresarial. A year ago, I discovered the world of programming through a TikTok video, at a crucial moment of career transition. I instantly fell in love with front-end development and the transformative power of digital interfaces.\n\nMy professional journey started long before tech. For much of my life, I played football at prominent clubs in Rio de Janeiro, my hometown. As an athlete, I developed essential leadership skills, teamwork, and decision-making under pressure. In 2024 I was in my last year of high school, 18 years old with no fixed contract, and I chose to redirect my career.\n\nIn 2024, I started my corporate path as a call center intern at 4C Digital, where I worked in debt collection and was promoted. At Leader Empresarial, I worked as a Commercial Analyst and, through networking with the IT team, I got the opportunity to work as a front-end developer, where I am today.\n\nToday, I combine my experience in leadership, commitment, and teamwork with my passion for programming. I constantly improve my technical skills through specialized courses, always focused on becoming an excellent developer. My goal is to contribute with innovative solutions that transform user experience and add real value to businesses."
+  },
+  "trajectory": {
+    "title": "Career",
+    "current": "Current"
+  },
+  "skills": {
+    "title": "Skills",
+    "technologies": "Technologies",
+    "technologiesHint": "Click to see details about each technology",
+    "softSkills": "Soft Skills",
+    "softSkillsHint": "Click on cards to learn more about each skill"
+  },
+  "certificates": {
+    "title": "Certificates & Education",
+    "education": "Education",
+    "studying": "Studying",
+    "softwareEngineering": "Software Engineering",
+    "estacio": "Estácio",
+    "progress": "2/5 · 2nd semester",
+    "certificatesLabel": "Certificates",
+    "viewCertificate": "View Certificate",
+    "start": "Start",
+    "completed": "Completed"
+  },
+  "contact": {
+    "title": "Let's Work Together?",
+    "message": "I'm always open to new projects and opportunities. Get in touch!"
+  },
+  "footer": {
+    "rights": "© 2025 Pedro Henrique. All rights reserved."
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "nav": {
+    "home": "Início",
+    "projects": "Projetos",
+    "about": "Sobre",
+    "skills": "Habilidades",
+    "certificates": "Certificados",
+    "contact": "Contato"
+  },
+  "intro": {
+    "hello": "Olá, mundo!"
+  },
+  "hero": {
+    "badge": "Front-end Developer",
+    "greeting": "Olá, mundo! 👋",
+    "iAm": "Eu sou ",
+    "role": "Desenvolvedor Front-end",
+    "subtitle": "Desenvolvedor Front-end apaixonado por criar experiências web modernas e intuitivas que transformam ideias em interfaces impactantes.",
+    "contact": "Contato",
+    "github": "GitHub",
+    "resume": "Currículo"
+  },
+  "featured": {
+    "title": "Projeto em Destaque",
+    "subtitle": "em destaque:",
+    "badge": "Em destaque",
+    "viewProject": "Ver Projeto",
+    "repository": "Repositório"
+  },
+  "projects": {
+    "title": "Projetos",
+    "viewDetails": "Ver Detalhes"
+  },
+  "about": {
+    "title": "Sobre Mim",
+    "readFullStory": "Ler história completa →",
+    "short": "Atualmente trabalho como desenvolvedor front-end na Leader Empresarial. Desenvolvedor Front-end com 19 anos, apaixonado por criar interfaces modernas e intuitivas. Com experiência em liderança e trabalho em equipe desenvolvida durante anos no futebol, hoje aplico essas habilidades no desenvolvimento de soluções tecnológicas inovadoras.",
+    "full": "Sou Pedro Henrique De Lima Arêas, tenho 19 anos e atuo como desenvolvedor front-end na Leader Empresarial. Há um ano, descobri o mundo da programação através de um vídeo no TikTok, em um momento crucial de transição na minha carreira. Me apaixonei instantaneamente pelo desenvolvimento front-end e pelo poder transformador das interfaces digitais.\n\nMinha jornada profissional começou muito antes da tecnologia. Durante grande parte da minha vida, joguei futebol em clubes de destaque do Rio de Janeiro, minha cidade natal. Como atleta, desenvolvi habilidades essenciais de liderança, trabalhando em equipe e tomando decisões estratégicas sob pressão. Em 2024 estava no último ano do ensino médio, aos 18 anos e sem contrato definido, optei por redirecionar minha carreira profissional.\n\nEm 2024, iniciei minha trajetória corporativa como estagiário em call center na 4C Digital, onde atuei em recuperação de crédito e fui promovido. Na Leader Empresarial, atuei como Analista Comercial e, através do networking com a equipe de T.I., conquistei a oportunidade de atuar como desenvolvedor front-end, onde estou até hoje.\n\nHoje, combino minha experiência em liderança, comprometimento e trabalho em equipe com minha paixão pela programação. Busco constantemente aprimorar minhas habilidades técnicas através de cursos especializados, mantendo sempre o foco em me tornar um programador de excelência. Meu objetivo é contribuir com soluções inovadoras que transformem a experiência dos usuários e agreguem valor real aos negócios."
+  },
+  "trajectory": {
+    "title": "Trajetória",
+    "current": "Atual"
+  },
+  "skills": {
+    "title": "Habilidades",
+    "technologies": "Tecnologias",
+    "technologiesHint": "Clique para ver detalhes sobre cada tecnologia",
+    "softSkills": "Soft Skills",
+    "softSkillsHint": "Clique nos cards para saber mais sobre cada habilidade"
+  },
+  "certificates": {
+    "title": "Certificados e Formação",
+    "education": "Formação",
+    "studying": "Cursando",
+    "softwareEngineering": "Engenharia de Software",
+    "estacio": "Estácio",
+    "progress": "2/5 · 2º semestre",
+    "certificatesLabel": "Certificados",
+    "viewCertificate": "Ver Certificado",
+    "start": "Iniciar",
+    "completed": "Concluído"
+  },
+  "contact": {
+    "title": "Vamos Trabalhar Juntos?",
+    "message": "Estou sempre aberto a novos projetos e oportunidades. Entre em contato!"
+  },
+  "footer": {
+    "rights": "© 2025 Pedro Henrique. Todos os direitos reservados."
+  }
+}
